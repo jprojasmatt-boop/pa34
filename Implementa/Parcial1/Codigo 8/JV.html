@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparar Estaturas</title>
+</head>
+<body>
+    <!--
+    Codig:8
+    fecha :23-09-2025
+    Objetivo: Estaturas
+    autor by Juan Pablo Rojas Mata
+    -->
+<script>
+    let n1 = prompt("Nombre de la primera persona:");
+    let e1 = parseFloat(prompt("Estatura de " + n1 + " (en metros):"));
+
+    let n2 = prompt("Nombre de la segunda persona:");
+    let e2 = parseFloat(prompt("Estatura de " + n2 + " (en metros):"));
+
+    if (isNaN(e1) || isNaN(e2)) {
+        console.log("Por favor, ingresa estaturas válidas en formato numérico.");
+    } else if (e1 > e2) {
+        console.log(n1 + " es más alto/a que " + n2);
+    } else if (e1 < e2) {
+        console.log(n2 + " es más alto/a que " + n1);
+    } else {
+        console.log(n1 + " y " + n2 + " tienen la misma estatura.");
+    }
+    
+</script>    
+ <a href="../../../Index.HTML"><img src="img/casa.png" alt="Regreso" width="32px"></a>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descuento de Bebida</title>
+</head>
+<!--
+codigo 7
+fecha 19 septiembre 2025
+objetivo bebidas
+autor by juan pablo rojas mata-->>
+<body>
+    <script>
+        let bebida = prompt("Elige una bebida:");
+        let precioInput = prompt("Ingresa el precio de la bebida:");
+        let precioBase = parseFloat(precioInput);
+        let descuento = 0.10;
+
+        let precioFinal = precioBase - (precioBase * descuento);
+
+        console.log("La bebida es:", bebida);
+        console.log("El descuento es de:", descuento * 100 + "%");
+        console.log("El pago total es:", precioFinal.toFixed(2) + " pesos");
+    </script>
+</body>
+ <a href="../../../Index.HTML"><img src="img/casa.png" alt="Regreso" width="32px"></a>
+</html>
